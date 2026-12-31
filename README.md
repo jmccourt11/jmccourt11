@@ -1,7 +1,7 @@
 # Hi there, I'm Joseph (Joey) McCourt! 👋  
 
 ### About Me  
-I’m a physicist and postdoctoral researcher at Argonne National Laboratory, working at the Advanced Photon Source (APS). My research focuses on **X-ray scattering, diffraction, and imaging**, leveraging high-brightness synchrotron sources to study the **assembly and characterization of nanomaterials**.  
+I’m a physicist and Scientist II at [Lila Sciences](https://www.lila.ai), where I build AI-driven workflows for X-ray characterization and data analysis. Before that, I was a postdoc at Argonne National Laboratory, working at the Advanced Photon Source (APS) on **X-ray scattering, diffraction, and imaging** of **nanomaterials**.  
 
 ### Interests
 - **X-ray Scattering & Imaging** – Exploring reciprocal (Fourier) space characterization
@@ -11,8 +11,7 @@ I’m a physicist and postdoctoral researcher at Argonne National Laboratory, wo
 -  **AI Automation:** Using AI-powered tools to boost productivity and creativity.
 
 ### Connect with Me  
-- [Me @ Argonne National Laboratory](https://www.anl.gov/profile/joseph-mccourt) 
-- [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-mccourt-4a9327124/)
+- [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-mccourt/)
 - [mccourtphysics.com](https://www.mccourtphysics.com)
 - 📧 mccourt.joseph@gmail.com
 
